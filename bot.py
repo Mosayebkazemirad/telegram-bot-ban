@@ -3,7 +3,7 @@ import time
 from telegram import Update, ChatMemberUpdated
 from telegram.ext import Application, ChatMemberHandler, ContextTypes
 
-BOT_TOKEN = "9011700269:AAFNaQ5vIAM_IaGaFb3orZAhL0X0WiwjsDI"
+BOT_TOKEN = "Your Token"
 
 logging.basicConfig(level=logging.INFO)
 
